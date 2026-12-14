@@ -1,3 +1,7 @@
+### v0.1.29 - 14 December 2026
+
+- Allowlist join types in select joins (#64)
+
 ### v0.1.28 - 13 March 2025
 
 - Replace deprecated (in Node.js 22) `util.isDate(val)` with `val instanceof Date`
